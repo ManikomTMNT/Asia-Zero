@@ -12,6 +12,8 @@ public class PlayerMovement : MonoBehaviour {
 
 	PlayerAttackHitbox atk_hitbox;
 
+	float slash_delay = 0f;
+
 	public bool can_move = true;
 
 	int hp = 5;
@@ -92,6 +94,7 @@ public class PlayerMovement : MonoBehaviour {
 
 	void Update() {
 		invulnera_time -= Time.deltaTime;
+		slash_delay -= Time.deltaTime;
 
 		if (invulnera_time >= 0) {
 			sprite.color = new Color(1f, 1f, 1f, 0.5f);
@@ -105,7 +108,8 @@ public class PlayerMovement : MonoBehaviour {
 			jump_buffer_timer -= Time.deltaTime;
 		}
 
-		if (Input.GetButtonDown("Attack") && !is_bouncing) {
+		if (Input.GetButtonDown("Attack") && !is_bouncing && slash_delay <= 0) {
+			slash_delay = .4f;
 			atk_hitbox.Attack();
 			animator.SetTrigger("atk");
 		}

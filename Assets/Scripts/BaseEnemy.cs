@@ -18,17 +18,6 @@ public class BaseEnemy : MonoBehaviour {
 		original_color = sprite.color;
 	}
 
-	void Update() {
-		/*bullet_delay--;
-		if (bullet_delay <= 0) {
-			bullet_delay = 30;
-			GameObject bull = Instantiate (bullet_prefab);
-			bull.transform.position = transform.position;
-
-			bull.GetComponent<Bullet> ().dir = new Vector2 ((Random.value*2)-1, (Random.value*2)-1);
-		}*/
-	}
-
 	public void Damage(float _hp) {
 		hp -= _hp;
 
