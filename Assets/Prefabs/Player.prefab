@@ -45,6 +45,22 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!1 &1192763872742236
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 4694345115727188}
+  - component: {fileID: 61487113324891546}
+  m_Layer: 9
+  m_Name: PlayerBullBox
+  m_TagString: PlayerBullBox
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
 --- !u!1 &1312895362350214
 GameObject:
   m_ObjectHideFlags: 0
@@ -151,8 +167,22 @@ Transform:
   - {fileID: 4438261154607444}
   - {fileID: 4316533228618010}
   - {fileID: 4614048571040044}
+  - {fileID: 4694345115727188}
   m_Father: {fileID: 0}
   m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &4694345115727188
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1192763872742236}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4625589119776548}
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &4853679119640028
 Transform:
@@ -210,7 +240,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.63, y: 1}
+  m_Size: {x: 1.9, y: 1}
   m_EdgeRadius: 0
 --- !u!61 &61457626214291738
 BoxCollider2D:
@@ -236,6 +266,31 @@ BoxCollider2D:
   m_AutoTiling: 0
   serializedVersion: 2
   m_Size: {x: 0.84, y: 1.6}
+  m_EdgeRadius: 0
+--- !u!61 &61487113324891546
+BoxCollider2D:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1192763872742236}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.23, y: 0.31}
   m_EdgeRadius: 0
 --- !u!61 &61651205637804770
 BoxCollider2D:
@@ -318,9 +373,7 @@ MonoBehaviour:
   movement_spd: 6
   jump_force: 14
   bounce_force: 15
-  bounce_decay: 0.15
-  bounce_decay_increase: 0.08
-  bounce_rebound_force: 15
+  bounce_duration: 2
   coyote_time: 0.2
   jump_buffer_time: 0.15
 --- !u!114 &114589165424295550

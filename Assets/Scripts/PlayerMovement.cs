@@ -116,6 +116,7 @@ public class PlayerMovement : MonoBehaviour {
 
 		if (Input.GetButtonDown("Dash") && dash_cooldown_timer <= 0 && !is_dashing && !is_bouncing) {
 			if (ground_touch || !has_air_dashed) {
+				animator.SetTrigger("dash");
 				StartDash();
 			}
 		}
