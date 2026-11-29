@@ -84,7 +84,7 @@ public class PlayerMovement : MonoBehaviour {
 	}
 
 	public void GetHit(int dmg) {
-		if (invulnera_time <= 0 && !is_bouncing && !is_dashing) {
+		if (invulnera_time <= 0 && !is_bouncing) {
 			invulnera_time = 3.0f;
 			hp -= dmg;
 		}
