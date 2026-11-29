@@ -59,6 +59,21 @@ public class AntithisBoss : BaseBoss
 
 	[SerializeField] GameObject bullet_prefab;
 
+	int jumpDashPhase = 0;
+
+	float jumpDashDirection;
+	float jumpDashShotTimer = 0f;
+	float jumpDashTrailTimer = 0f;
+
+	float jumpDashJumpSpeed = 4f;
+	float jumpDashJumpForce = 16f;
+
+	float jumpDashSpeed = 11f;
+	float jumpDashDuration = 0.65f;
+
+	float jumpDashShotInterval = 0.22f;
+	float jumpDashTrailInterval = 0.09f;
+
 	public enum BossState {
 		Walk,
 		Jump,
@@ -66,7 +81,7 @@ public class AntithisBoss : BaseBoss
 		BulletThrow,
 		SkyDash,
 		Dash,
-		CurvedRain
+		CurvedRain, JumpDash
 	}
 
 	public BossState current_state;
@@ -108,6 +123,10 @@ public class AntithisBoss : BaseBoss
 			Walk();
 			break;
 
+		case BossState.JumpDash:
+			JumpDash();
+			break;
+
 		case BossState.Jump:
 			Jump();
 			break;
@@ -146,7 +165,7 @@ public class AntithisBoss : BaseBoss
 		timer += Time.deltaTime;
 
 		if (timer >= 0.85f || Mathf.Abs(player.position.x - transform.position.x) < 0.2) {
-			SwitchState(Crap.Choose<BossState>(BossState.Jump, BossState.BulletThrow, BossState.Dash, BossState.SkyDash));
+			SwitchState(Crap.Choose<BossState>(BossState.Jump, BossState.BulletThrow, BossState.Dash, BossState.SkyDash, BossState.JumpDash));
 			anim.SetBool("walk", false);
 		}
 	}
@@ -188,7 +207,7 @@ public class AntithisBoss : BaseBoss
 				BossState.Walk,
 				BossState.Idle,
 				BossState.Jump,
-				BossState.BulletThrow, BossState.Dash, BossState.SkyDash, BossState.CurvedRain
+				BossState.BulletThrow, BossState.Dash, BossState.SkyDash, BossState.CurvedRain, BossState.JumpDash
 			));
 		}
 	}
@@ -206,7 +225,8 @@ public class AntithisBoss : BaseBoss
 			SwitchState(Crap.Choose<BossState> (
 				BossState.Walk,
 				BossState.Jump,
-				BossState.BulletThrow, BossState.Dash, BossState.SkyDash, BossState.CurvedRain));
+				BossState.BulletThrow, BossState.Dash, BossState.SkyDash, BossState.CurvedRain, BossState.JumpDash));
+			SwitchState (BossState.JumpDash);
 		}
 	}
 
@@ -253,7 +273,7 @@ public class AntithisBoss : BaseBoss
 				anim.SetBool("bullet", false);
 				anim.StopPlayback ();
 				current_state = Crap.Choose<BossState> (BossState.Jump, BossState.Idle, BossState.BulletThrow,
-					BossState.Dash, BossState.SkyDash, BossState.CurvedRain);
+					BossState.Dash, BossState.SkyDash, BossState.CurvedRain, BossState.JumpDash);
 			}
 		}
 	}
@@ -386,7 +406,7 @@ public class AntithisBoss : BaseBoss
 						BossState.Walk,
 						BossState.Jump,
 						BossState.Idle,
-						BossState.BulletThrow, BossState.CurvedRain
+						BossState.BulletThrow, BossState.CurvedRain, BossState.JumpDash
 					));
 				}
 				else {
@@ -511,7 +531,7 @@ public class AntithisBoss : BaseBoss
 						BossState.Jump,
 						BossState.Idle,
 						BossState.BulletThrow,
-						BossState.SkyDash
+						BossState.SkyDash, BossState.JumpDash
 					));
 				}
 				else {
@@ -558,6 +578,177 @@ public class AntithisBoss : BaseBoss
 
 				bull.GetComponent<SpriteRenderer>().sprite = b;
 			}
+		}
+	}
+
+	void JumpDash() {
+
+		// jump  to side
+		if (jumpDashPhase == 0) {
+			jumpDashDirection = Random.value < 0.5f ? -1f : 1f;
+
+			spr.flipX = jumpDashDirection < 0;
+
+			rb.velocity = new Vector2(
+				jumpDashDirection * jumpDashJumpSpeed,
+				0
+			);
+
+			rb.AddForce(
+				Vector2.up * jumpDashJumpForce,
+				ForceMode2D.Impulse
+			);
+
+			jumpDashShotTimer = 0;
+			jumpDashPhase = 1;
+
+			anim.SetBool("jump", true);
+		}
+
+		// fire while jump
+		else if (jumpDashPhase == 1) {
+
+			jumpDashShotTimer += Time.deltaTime;
+
+			if (rb.velocity.y <= 0) {
+				anim.SetBool("jump", false);
+				anim.SetBool("fall", true);
+			}
+
+			if (jumpDashShotTimer >= jumpDashShotInterval) {
+				jumpDashShotTimer = 0;
+				JumpDashVolley();
+			}
+
+			if (ground_touch && rb.velocity.y <= 0) {
+
+				anim.SetBool("fall", false);
+
+				// target
+				jumpDashDirection = Mathf.Sign(
+					player.position.x - transform.position.x
+				);
+
+				spr.flipX = jumpDashDirection < 0;
+
+				jumpDashPhase = 2;
+
+				timer = 0;
+				jumpDashTrailTimer = 0;
+
+				anim.SetBool("dash", true);
+			}
+		}
+
+		// jump & leave bullet trail
+		else if (jumpDashPhase == 2) {
+
+			timer += Time.deltaTime;
+			jumpDashTrailTimer += Time.deltaTime;
+
+			rb.velocity = new Vector2(
+				jumpDashDirection * jumpDashSpeed,
+				0
+			);
+
+			if (jumpDashTrailTimer >= jumpDashTrailInterval) {
+				jumpDashTrailTimer = 0;
+				SpawnDashTrail();
+			}
+
+			if (timer >= jumpDashDuration) {
+
+				rb.velocity = Vector2.zero;
+
+				anim.SetBool("dash", false);
+
+				jumpDashPhase = 0;
+
+				SwitchState(Crap.Choose<BossState>(
+					BossState.Walk,
+					BossState.Jump,
+					BossState.Idle,
+					BossState.BulletThrow,
+					BossState.SkyDash
+				));
+			}
+		}
+	}
+
+	void JumpDashVolley() {
+
+		Sprite b = Crap.Choose<Sprite>(
+			bull_sprs2[0],
+			bull_sprs2[1],
+			bull_sprs2[2],
+			bull_sprs2[3],
+			bull_sprs2[4]
+		);
+
+		int count = 3;
+		float arc = 40f;
+
+		for (int i = 0; i < count; i++) {
+
+			float angle = -90f - arc / 2f
+				+ i * (arc / (count - 1));
+
+			angle += Random.Range(-5f, 5f);
+
+			float radian = angle * Mathf.Deg2Rad;
+
+			Vector2 direction = new Vector2(
+				Mathf.Cos(radian),
+				Mathf.Sin(radian)
+			);
+
+			GameObject bull = Instantiate(bullet_prefab);
+
+			bull.transform.position = transform.position;
+
+			Bullet bullet = bull.GetComponent<Bullet>();
+
+			bullet.dir = direction;
+			bullet.speed = Random.Range(4f, 5.5f);
+			bullet.lifeTime = 6f;
+
+			bull.GetComponent<SpriteRenderer>().sprite = b;
+		}
+	}
+
+	void SpawnDashTrail() {
+
+		Sprite b = Crap.Choose<Sprite>(
+			bull_sprs2[0],
+			bull_sprs2[1],
+			bull_sprs2[2],
+			bull_sprs2[3],
+			bull_sprs2[4]
+		);
+
+		int count = 2;
+
+		for (int i = 0; i < count; i++) {
+
+			float vertical = Random.Range(-0.4f, 0.4f);
+
+			Vector2 direction = new Vector2(
+				-jumpDashDirection,
+				vertical
+			).normalized;
+
+			GameObject bull = Instantiate(bullet_prefab);
+
+			bull.transform.position = transform.position
+				+ new Vector3(-jumpDashDirection * 0.5f, 0, 0);
+
+			Bullet bullet = bull.GetComponent<Bullet>();
+
+			bullet.dir = direction;
+			bullet.speed = Random.Range(4f, 6f);
+			bullet.lifeTime = 4f;
+
+			bull.GetComponent<SpriteRenderer>().sprite = b;
 		}
 	}
 }
