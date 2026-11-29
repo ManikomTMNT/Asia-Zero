@@ -195,9 +195,21 @@ public class PlayerMovement : MonoBehaviour {
 
 		sprite.flipX = (dir == -1);
 
+		float m = hmovement * movement_spd;
+		float j = jump_force;
+
+		if (Input.GetButton ("SlowMvmt")) {
+			m = m / 1.5f;
+			j = j / 1.5f;
+			transform.Find ("PlayerBullBox").GetComponent<SpriteRenderer> ().enabled = true;
+		} else {
+			transform.Find ("PlayerBullBox").GetComponent<SpriteRenderer> ().enabled = false;
+		}
+
+
 		if (can_move && !is_bouncing && !is_charging_bounce) {
 			rb.velocity = new Vector2(
-				hmovement * movement_spd,
+				m,
 				rb.velocity.y
 			);
 		} else {
@@ -233,7 +245,7 @@ public class PlayerMovement : MonoBehaviour {
 		}
 
 		if (jump_buffer_timer > 0 && coyote_timer > 0 && can_move && !is_bouncing) {
-			rb.velocity = new Vector2(rb.velocity.x, jump_force);
+			rb.velocity = new Vector2(rb.velocity.x, j);
 
 			jump_buffer_timer = 0;
 			coyote_timer = 0;

@@ -149,8 +149,12 @@ Prefab:
       propertyPath: m_RootOrder
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 61487113324891546, guid: c4485c981fee06646a999607af72c480, type: 2}
+    - target: {fileID: 212502075016153936, guid: c4485c981fee06646a999607af72c480,
+        type: 2}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: c4485c981fee06646a999607af72c480, type: 2}
   m_IsPrefabParent: 0
 --- !u!1 &562023678
@@ -1046,26 +1050,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1666101068 stripped
-GameObject:
-  m_PrefabParentObject: {fileID: 1192763872742236, guid: c4485c981fee06646a999607af72c480,
-    type: 2}
-  m_PrefabInternal: {fileID: 494897365}
---- !u!58 &1666101069
-CircleCollider2D:
-  m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 1666101068}
-  m_Enabled: 1
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
-  serializedVersion: 2
-  m_Radius: 0.11
 --- !u!1 &2003445033
 GameObject:
   m_ObjectHideFlags: 0
