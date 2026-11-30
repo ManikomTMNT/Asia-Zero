@@ -249,7 +249,15 @@ public class AntithisBoss : BaseBoss
 	}
 
 	void BulletThrow() {
-		ResetX ();
+		float distance = Mathf.Abs(player.position.x - transform.position.x);
+
+		if (distance < 3f) {
+			float direction = Mathf.Sign(transform.position.x - player.position.x);
+			rb.velocity = new Vector2(direction * 3f, rb.velocity.y);
+		}
+		else {
+			ResetX();
+		}
 
 		timer += Time.deltaTime;
 		anim.SetBool ("bulletwindup", true);
@@ -376,7 +384,6 @@ public class AntithisBoss : BaseBoss
 
 	void SkyDash() {
 		ResetX();
-		rb.velocity = Vector2.zero;
 
 		timer += Time.deltaTime;
 
@@ -503,7 +510,6 @@ public class AntithisBoss : BaseBoss
 
 	void CurvedRain() {
 		ResetX();
-		rb.velocity = Vector2.zero;
 
 		timer += Time.deltaTime;
 
@@ -657,8 +663,6 @@ public class AntithisBoss : BaseBoss
 			}
 
 			if (timer >= jumpDashDuration) {
-
-				rb.velocity = Vector2.zero;
 
 				anim.SetBool("dash", false);
 
