@@ -110,6 +110,10 @@ public class TestBoss : BaseBoss
 
 	void Update()
 	{
+		if (!active) {
+			SwitchState (BossState.Idle);
+			return;
+		}
 		switch (current_state) {
 		case BossState.Walk:
 			Walk();
