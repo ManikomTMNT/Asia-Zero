@@ -101,6 +101,13 @@ public class AntithisBoss : BaseBoss
 		has = false;
 		current_state = state;
 		dashing = false;
+		rain_phase = 0;
+		rain_wave = 0;
+
+		curved_phase = 0;
+		curved_wave = 0;
+
+		jumpDashPhase = 0;
 	}
 
 	void FixedUpdate() {
@@ -226,7 +233,6 @@ public class AntithisBoss : BaseBoss
 				BossState.Walk,
 				BossState.Jump,
 				BossState.BulletThrow, BossState.Dash, BossState.SkyDash, BossState.CurvedRain, BossState.JumpDash));
-			SwitchState (BossState.JumpDash);
 		}
 	}
 
@@ -280,7 +286,7 @@ public class AntithisBoss : BaseBoss
 				shooting = false;
 				anim.SetBool("bullet", false);
 				anim.StopPlayback ();
-				current_state = Crap.Choose<BossState> (BossState.Jump, BossState.Idle, BossState.BulletThrow,
+				current_state = Crap.Choose<BossState> (BossState.Jump, BossState.Idle,
 					BossState.Dash, BossState.SkyDash, BossState.CurvedRain, BossState.JumpDash);
 			}
 		}
@@ -377,7 +383,7 @@ public class AntithisBoss : BaseBoss
 			SwitchState(Crap.Choose<BossState>(
 				BossState.BulletThrow,
 				BossState.Idle,
-				BossState.Jump, BossState.CurvedRain
+				BossState.Jump, BossState.CurvedRain, BossState.SkyDash
 			));
 		}
 	}
