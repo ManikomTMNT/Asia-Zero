@@ -37,6 +37,9 @@ public class TestBoss : BaseBoss
 	[SerializeField] GameObject TNPC;
 	[SerializeField] GameObject TNPC2;
 
+	[SerializeField] AudioClip myMusic;
+	[SerializeField] GameObject audSource;
+
 	public enum BossState {
 		Walk,
 		Jump,
@@ -87,6 +90,9 @@ public class TestBoss : BaseBoss
 
 		yield return StartCoroutine(TNPC.GetComponent<NPC> ().IAction());
 		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = true;
+
+		audSource.GetComponent<AudioSource> ().clip = myMusic;
+		audSource.GetComponent<AudioSource> ().Play ();
 
 		active = true;
 	}

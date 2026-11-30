@@ -160,7 +160,7 @@ public class PlayerMovement : MonoBehaviour {
 			bouncernouncer.SetActive(false);
 		}
 
-		if (Input.GetButtonDown("Bounce") && is_bouncing) {
+		if ((Input.GetButtonDown("Bounce") && is_bouncing) || !can_move) {
 			bounce_hitbox.can_atk = false;
 			is_bouncing = false;
 			bounce_timer = 0f;

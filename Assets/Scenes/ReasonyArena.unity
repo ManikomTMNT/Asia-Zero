@@ -4767,7 +4767,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 728c8cd25cea13944b2a3fc7499da147, type: 3}
+  m_audioClip: {fileID: 0}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -4956,6 +4956,8 @@ MonoBehaviour:
   wall2: {fileID: 1129961445}
   TNPC: {fileID: 1455184503}
   TNPC2: {fileID: 2032956318}
+  myMusic: {fileID: 8300000, guid: 728c8cd25cea13944b2a3fc7499da147, type: 3}
+  audSource: {fileID: 1951662475}
   current_state: 0
 --- !u!61 &2113656862
 BoxCollider2D:
