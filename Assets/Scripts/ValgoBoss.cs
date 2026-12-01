@@ -62,6 +62,8 @@ public class ValgoBoss : BaseBoss
 	Transform hitbox_transform;
 
 	float timer;
+	bool active = false;
+	public GameObject TNPC;
 
 	void Awake() {
 		atk_hitbox = transform.Find("AttackHitbox").GetComponent<EnemyAtkHitbox>();
@@ -89,13 +91,32 @@ public class ValgoBoss : BaseBoss
 		current_state = BossState.Idle;
 		timer = 0;
 		spr = GetComponent<SpriteRenderer>();
+	}
+
+	public void IntroCutscene() {
+		StartCoroutine (IIntroCutscene ());
+	}
+
+	IEnumerator IIntroCutscene() {
+		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
+
+		yield return new WaitForSeconds (1f);
+
+		yield return StartCoroutine(TNPC.GetComponent<NPC> ().IAction());
+		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = true;
 
 		audSource.GetComponent<AudioSource> ().clip = myMusic;
 		audSource.GetComponent<AudioSource> ().Play ();
+
+		active = true;
 	}
 
 	void Update()
 	{
+		if (!active) {
+			SwitchState (BossState.Idle);
+			return;
+		}
 		switch (current_state) {
 		case BossState.Walk:
 			Walk();
