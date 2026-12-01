@@ -285,7 +285,9 @@ MonoBehaviour:
   - Bubs sucks, doesnt he?
   - yeah!
   imgs: []
+  imgs_r: []
   imger: {fileID: 114697470738440202}
+  imger_r: {fileID: 114528347788952624}
 --- !u!114 &114828678341458398
 MonoBehaviour:
   m_ObjectHideFlags: 1
