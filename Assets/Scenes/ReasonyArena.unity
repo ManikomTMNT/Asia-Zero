@@ -417,7 +417,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7967e54272fe13e48891950b5c291c45, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sceneo: ReasonyArena
+  sceneo: Intermission
   spawno: PlayerSpawn1
 --- !u!61 &543031047
 BoxCollider2D:

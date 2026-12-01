@@ -9,8 +9,14 @@ EditorBuildSettings:
     path: Assets/Scenes/Tutorial.unity
     guid: cc82fd9376540034fabb08ed3278fa38
   - enabled: 1
-    path: Assets/Scenes/valgooo.unity
+    path: Assets/Scenes/ValgoArena.unity
     guid: 9eb6932ed52f4d44992137a98ec1360c
   - enabled: 1
     path: Assets/Scenes/ReasonyArena.unity
+    guid: 82c496288c9f00943a235fab8f494fb8
+  - enabled: 1
+    path: Assets/Scenes/Intermission.unity
+    guid: 43e8eeb8393b44345b3bee17f5ac8275
+  - enabled: 1
+    path: Assets/Scenes/valgooo 1.unity
     guid: 00000000000000000000000000000000
