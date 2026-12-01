@@ -46,6 +46,9 @@ public class ValgoBoss : BaseBoss
 
 	[SerializeField] GameObject bullet_prefab;
 
+	[SerializeField] AudioClip myMusic;
+	[SerializeField] GameObject audSource;
+
 	public enum BossState {
 		Walk,
 		Jump,
@@ -86,6 +89,9 @@ public class ValgoBoss : BaseBoss
 		current_state = BossState.Idle;
 		timer = 0;
 		spr = GetComponent<SpriteRenderer>();
+
+		audSource.GetComponent<AudioSource> ().clip = myMusic;
+		audSource.GetComponent<AudioSource> ().Play ();
 	}
 
 	void Update()
