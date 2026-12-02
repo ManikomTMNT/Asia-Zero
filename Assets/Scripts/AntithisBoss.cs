@@ -18,8 +18,6 @@ public class AntithisBoss : BaseBoss
 	bool ground_touch = false;
 
 	bool has = false;
-
-	EnemyAtkHitbox atk_hitbox;
 	SpriteRenderer spr;
 
 	public Sprite[] bull_sprs;
@@ -46,7 +44,6 @@ public class AntithisBoss : BaseBoss
 	[SerializeField] AudioClip myMusic;
 	[SerializeField] GameObject audSource;
 
-
 	int curved_wave = 0;
 	int curved_phase = 0;
 
@@ -56,9 +53,6 @@ public class AntithisBoss : BaseBoss
 	Animator anim;
 	Transform player;
 	float jump_direction;
-
-	int slash_count = 0;
-	float slash_move_speed = 5f;
 
 	[SerializeField] GameObject bullet_prefab;
 
@@ -93,9 +87,7 @@ public class AntithisBoss : BaseBoss
 	float timer;
 
 	void Awake() {
-		atk_hitbox = transform.Find("AttackHitbox").GetComponent<EnemyAtkHitbox>();
 		anim = GetComponent<Animator> ();
-		Transform hitbox_transform = atk_hitbox.transform;
 		boxcollider = GetComponent<BoxCollider2D>();
 		audSource.GetComponent<AudioSource> ().clip = myMusic;
 		audSource.GetComponent<AudioSource> ().Play ();
@@ -271,17 +263,17 @@ public class AntithisBoss : BaseBoss
 		}
 
 		timer += Time.deltaTime;
-		anim.SetBool ("bulletwindup", true);
+		anim.SetBool ("magicw", true);
 
 		if (timer >= 0.9f && !shooting) {
-			anim.SetBool ("bulletwindup", false);
+			anim.SetBool ("magicw", false);
 			shooting = true;
 			timer = 0;
 			shots = 0;
 		}
 
 		if (shooting && timer >= shotWait) {
-			anim.SetBool ("bulletwindup", false);
+			anim.SetBool ("magicw", false);
 			timer = 0;
 			shots++;
 
@@ -289,7 +281,7 @@ public class AntithisBoss : BaseBoss
 
 			if (shots >= 11) {
 				shooting = false;
-				anim.SetBool("bullet", false);
+				anim.SetBool("magic", false);
 				anim.StopPlayback ();
 				current_state = Crap.Choose<BossState> (BossState.Jump, BossState.Idle,
 					BossState.Dash, BossState.SkyDash, BossState.CurvedRain, BossState.JumpDash);
@@ -299,8 +291,7 @@ public class AntithisBoss : BaseBoss
 
 
 	void BulletShot() {
-		anim.SetBool("bullet", true);
-		anim.Play("ValgoBullet", -1, 0f);
+		anim.SetBool("magic", true);
 
 		if (player == null) return;
 
@@ -356,7 +347,6 @@ public class AntithisBoss : BaseBoss
 
 
 	void Dash() {
-		ResetX ();
 
 		timer += Time.deltaTime;
 
@@ -365,6 +355,7 @@ public class AntithisBoss : BaseBoss
 				dash_direction = Mathf.Sign(player.position.x - transform.position.x);
 				spr.flipX = dash_direction < 0;
 				has = true;
+				ResetX ();
 			}
 			anim.SetBool ("dashwindup", true);
 			return;
@@ -395,10 +386,9 @@ public class AntithisBoss : BaseBoss
 
 	void SkyDash() {
 		ResetX();
+		anim.SetBool("magic", true);
 
 		timer += Time.deltaTime;
-
-		anim.SetBool("airdash", false);
 
 		switch (rain_phase) {
 
@@ -419,6 +409,7 @@ public class AntithisBoss : BaseBoss
 
 				if (rain_wave >= 4) {
 					rain_phase = 0;
+					anim.SetBool("magic", false);
 
 					SwitchState(Crap.Choose<BossState>(
 						BossState.Walk,
@@ -523,6 +514,7 @@ public class AntithisBoss : BaseBoss
 		ResetX();
 
 		timer += Time.deltaTime;
+		anim.SetBool ("magic", true);
 
 		switch (curved_phase) {
 
@@ -542,6 +534,7 @@ public class AntithisBoss : BaseBoss
 
 				if (curved_wave >= 5) {
 					curved_phase = 0;
+					anim.SetBool ("magic", false);
 
 					SwitchState(Crap.Choose<BossState>(
 						BossState.Walk,
