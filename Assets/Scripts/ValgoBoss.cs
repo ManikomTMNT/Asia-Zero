@@ -228,7 +228,16 @@ public class ValgoBoss : BaseBoss
 
 	void Walk() {
 		anim.SetBool("walk", true);
-		float direction = Mathf.Sign(player.position.x - transform.position.x);
+		float distance = Mathf.Abs(player.position.x - transform.position.x);
+
+		float direction;
+
+		if (distance < 2f) {
+			direction = Mathf.Sign(transform.position.x - player.position.x);
+		}
+		else {
+			direction = Mathf.Sign(player.position.x - transform.position.x);
+		}
 
 		rb.velocity = new Vector2(walk_speed * direction, rb.velocity.y);
 
@@ -402,12 +411,12 @@ public class ValgoBoss : BaseBoss
 	}
 
 	void Dash() {
-		ResetX ();
 
 		timer += Time.deltaTime;
 
 		if (timer < 0.7f) {
 			if (!has) {
+				ResetX ();
 				dash_direction = Mathf.Sign(player.position.x - transform.position.x);
 				spr.flipX = dash_direction < 0;
 				has = true;

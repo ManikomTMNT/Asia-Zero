@@ -179,7 +179,6 @@ public class PlayerMovement : MonoBehaviour {
 				return;
 			}
 		}
-		Debug.Log (bounce_timer);
 		dash_cooldown_timer -= Time.fixedDeltaTime;
 
 		if (is_dashing) {

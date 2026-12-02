@@ -160,7 +160,17 @@ public class AntithisBoss : BaseBoss
 
 	void Walk() {
 		anim.SetBool("walk", true);
-		float direction = Mathf.Sign(player.position.x - transform.position.x);
+
+		float distance = Mathf.Abs(player.position.x - transform.position.x);
+
+		float direction;
+
+		if (distance < 2f) {
+			direction = Mathf.Sign(transform.position.x - player.position.x);
+		}
+		else {
+			direction = Mathf.Sign(player.position.x - transform.position.x);
+		}
 
 		rb.velocity = new Vector2(walk_speed * direction, rb.velocity.y);
 

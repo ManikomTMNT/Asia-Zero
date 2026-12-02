@@ -149,7 +149,16 @@ public class TestBoss : BaseBoss
 
 	void Walk() {
 		if (timer >= 0.3f) {
-			float direction = Mathf.Sign (player.position.x - transform.position.x);
+			float distance = Mathf.Abs(player.position.x - transform.position.x);
+
+			float direction;
+
+			if (distance < 3f) {
+				direction = Mathf.Sign(transform.position.x - player.position.x);
+			}
+			else {
+				direction = Mathf.Sign(player.position.x - transform.position.x);
+			}
 
 			rb.velocity = new Vector2 (walk_speed * direction, rb.velocity.y);
 
