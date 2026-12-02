@@ -65,6 +65,7 @@ public class ValgoBoss : BaseBoss
 	float timer;
 	bool active = false;
 	public GameObject TNPC;
+	public GameObject TNPC2;
 
 	void Awake() {
 		atk_hitbox = transform.Find("AttackHitbox").GetComponent<EnemyAtkHitbox>();
@@ -120,7 +121,7 @@ public class ValgoBoss : BaseBoss
 
 		yield return new WaitForSeconds (1f);
 
-		yield return StartCoroutine(TNPC.GetComponent<NPC> ().IAction());
+		yield return StartCoroutine(TNPC2.GetComponent<NPC> ().IAction());
 
 		doorico.SetActive (true);
 

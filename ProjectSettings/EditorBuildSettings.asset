@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 2f6a4490150a90e4ea4c92517df4453a
+  - enabled: 1
     path: Assets/Scenes/Tutorial.unity
     guid: cc82fd9376540034fabb08ed3278fa38
   - enabled: 1
@@ -18,5 +21,8 @@ EditorBuildSettings:
     path: Assets/Scenes/Intermission.unity
     guid: 43e8eeb8393b44345b3bee17f5ac8275
   - enabled: 1
-    path: Assets/Scenes/valgooo 1.unity
-    guid: 00000000000000000000000000000000
+    path: Assets/Scenes/AntithisArena.unity
+    guid: f6936785919562c489aeb5d875a4337a
+  - enabled: 1
+    path: Assets/Scenes/CouncilChambers.unity
+    guid: 62e850fb99324c443ad74d71ad28720e

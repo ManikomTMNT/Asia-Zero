@@ -85,6 +85,7 @@ public class AntithisBoss : BaseBoss
 	Transform hitbox_transform;
 
 	float timer;
+	bool active=false;
 
 	void Awake() {
 		anim = GetComponent<Animator> ();
@@ -120,8 +121,46 @@ public class AntithisBoss : BaseBoss
 		spr = GetComponent<SpriteRenderer>();
 	}
 
+	public GameObject TNPC;
+	public GameObject TNPC2;
+
+	public void IntroCutscene() {
+		StartCoroutine (IIntroCutscene ());
+	}
+
+	IEnumerator IIntroCutscene() {
+		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
+
+		yield return new WaitForSeconds (2f);
+
+		yield return StartCoroutine(TNPC.GetComponent<NPC> ().IAction());
+		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = true;
+
+		audSource.GetComponent<AudioSource> ().clip = myMusic;
+		audSource.GetComponent<AudioSource> ().Play ();
+
+		active = true;
+	}
+
+	IEnumerator IDefeatCutscene() {
+		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
+		SwitchState (BossState.Idle);
+
+		active = false;
+
+		yield return new WaitForSeconds (1f);
+
+		yield return StartCoroutine(TNPC2.GetComponent<NPC> ().IAction());
+
+		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = true;
+	}
+
 	void Update()
 	{
+		if (!active) {
+			SwitchState (BossState.Idle);
+			return;
+		}
 		switch (current_state) {
 		case BossState.Walk:
 			Walk();

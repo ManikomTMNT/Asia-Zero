@@ -62,6 +62,7 @@ public class PlayerMovement : MonoBehaviour {
 	static PlayerMovement instance;
 
 	void Awake() {
+		SetHpBar ();
 		if (instance == null) {
 			instance = this;
 			DontDestroyOnLoad(gameObject);
@@ -87,9 +88,13 @@ public class PlayerMovement : MonoBehaviour {
 		if (invulnera_time <= 0 && !is_bouncing && bounce_timer < -0.5f) {
 			invulnera_time = 4.0f;
 			hp -= dmg;
+			SetHpBar ();
 		}
 
-		Debug.Log(hp);
+	}
+
+	void SetHpBar() {
+		GameObject.FindGameObjectWithTag ("Canv").transform.Find ("HPText").GetComponent<UnityEngine.UI.Text> ().text = "HP: " + hp.ToString ();
 	}
 
 	void Update() {

@@ -8,6 +8,7 @@ TagManager:
   - NPC
   - Boss
   - PlayerBullBox
+  - Canv
   layers:
   - Default
   - TransparentFX

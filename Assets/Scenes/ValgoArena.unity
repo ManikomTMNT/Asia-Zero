@@ -1178,11 +1178,6 @@ Prefab:
     m_Modifications:
     - target: {fileID: 224349758938478332, guid: 0ae35662e2996db40b1cb2a92e236d35,
         type: 2}
-      propertyPath: m_RootOrder
-      value: 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 224349758938478332, guid: 0ae35662e2996db40b1cb2a92e236d35,
-        type: 2}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -1516,6 +1511,7 @@ MonoBehaviour:
   audSource: {fileID: 695787064}
   current_state: 2
   TNPC: {fileID: 394693871}
+  TNPC2: {fileID: 0}
 --- !u!61 &2113656862
 BoxCollider2D:
   m_ObjectHideFlags: 0
