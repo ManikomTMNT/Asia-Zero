@@ -702,8 +702,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dia_object: {fileID: 662082146}
   lines:
-  - ohohoho
-  - ahahahahaha
+  - Hey there, people ive never seen before
+  - Who are you?
+  - Do you know of any "S planet?", and anyone who could take me there?
+  - Well, WE can't, but we know someone who can!
+  - who?
+  - Many people, in fact, but the closest one to here is Valgo.
+  - Issue is, its gonna be pretty hard to convince him probably
+  - Why? Does he not like people?
+  - no
+  - yes
+  - well, how unfortunate.
+  - Good luck, i guess.
   imgs: []
   imgs_r: []
   player_in_range: 0

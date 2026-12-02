@@ -1306,12 +1306,12 @@ MonoBehaviour:
   dia_object: {fileID: 562023678}
   lines:
   - How very peculiar! Are you lost?
-  - well, i'm not from this... place?
-  - how astounding! you dont appear to be from this universe!
-  - could you help me get back by any chance
+  - Well, i'm not from this place?
+  - How astounding! You dont appear to be from this universe!
+  - Could you help me get back by any chance
   - No! SImply prepostorous!
-  - '...well, maybe. but first you''ll have to prove your worth to me!'
-  - awesome.
+  - Well, maybe. but first you'll have to prove your worth to me!
+  - Awesome.
   imgs:
   - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
   - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
@@ -4880,29 +4880,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dia_object: {fileID: 562023678}
   lines:
-  - that was rather immaculate. some would even call it exquisite!
-  - okay whatever, how do i get back.
-  - well, I hear there's some portal technology over on the S planet
+  - That was rather immaculate. Some would even call it exquisite!
+  - Okay whatever, how do i get back.
+  - Well, I hear there's some portal technology over on the S planet
   - S planet huh? what else is new?
-  - No! SImply prepostorous!
-  - '...well, maybe. but first you''ll have to prove your worth to me!'
-  - anyway i could help you get there. but i dont want to. so, uh, bye.
+  - Anyway i could help you get there. but i dont want to. so, uh, bye.
   imgs:
-  - {fileID: 21300000, guid: 0ca8bd9aa1b2e5a42a40cdc4dce4f2fb, type: 3}
-  - {fileID: 21300000, guid: 0ca8bd9aa1b2e5a42a40cdc4dce4f2fb, type: 3}
-  - {fileID: 21300000, guid: 0ca8bd9aa1b2e5a42a40cdc4dce4f2fb, type: 3}
-  - {fileID: 21300000, guid: 0ca8bd9aa1b2e5a42a40cdc4dce4f2fb, type: 3}
-  - {fileID: 21300000, guid: 0ca8bd9aa1b2e5a42a40cdc4dce4f2fb, type: 3}
-  - {fileID: 21300000, guid: 0ca8bd9aa1b2e5a42a40cdc4dce4f2fb, type: 3}
-  - {fileID: 21300000, guid: 0ca8bd9aa1b2e5a42a40cdc4dce4f2fb, type: 3}
+  - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
+  - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
+  - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
+  - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
+  - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
   imgs_r:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 21300000, guid: a8020ac0fd000804d9ba750395fb2539, type: 3}
+  - {fileID: 21300000, guid: a8020ac0fd000804d9ba750395fb2539, type: 3}
+  - {fileID: 21300000, guid: b53a18969f00e164ea9b1714f00f2366, type: 3}
+  - {fileID: 21300000, guid: b53a18969f00e164ea9b1714f00f2366, type: 3}
+  - {fileID: 21300000, guid: 4482387f4cb3d534282586e8836f2072, type: 3}
   player_in_range: 0
 --- !u!4 &2032956320
 Transform:

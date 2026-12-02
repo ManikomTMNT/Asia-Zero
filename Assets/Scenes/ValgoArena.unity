@@ -110,6 +110,76 @@ NavMeshSettings:
     tileSize: 256
     accuratePlacement: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &346003269
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 346003271}
+  - component: {fileID: 346003270}
+  m_Layer: 0
+  m_Name: ValgoNPC (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &346003270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 346003269}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a52f55932f259e448ab13eb02201749, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dia_object: {fileID: 1392405587}
+  lines:
+  - Well? are you done?
+  - Hmph... thou art rather formidable, I must admit.
+  - so, about that S planet...
+  - Aye, aye. A promise is a promise.
+  - Great. can we go now?
+  - Most certainly. Though I must ask... what business hast thou on such a distant
+    world?
+  - Trying to get home.
+  - '...Ah. A noble pursuit, indeed.'
+  imgs:
+  - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
+  - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
+  - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
+  - {fileID: 21300000, guid: 4db80fefe7b020348bcbb894ba32f3e5, type: 3}
+  - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
+  - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
+  - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
+  - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
+  imgs_r:
+  - {fileID: 21300000, guid: 4482387f4cb3d534282586e8836f2072, type: 3}
+  - {fileID: 21300000, guid: 4482387f4cb3d534282586e8836f2072, type: 3}
+  - {fileID: 21300000, guid: 13a2b511f98d3634985b478e8fa8bc18, type: 3}
+  - {fileID: 21300000, guid: 13a2b511f98d3634985b478e8fa8bc18, type: 3}
+  - {fileID: 21300000, guid: f928f83584e7fa145aa9140f11c1135c, type: 3}
+  - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
+  - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
+  - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
+  player_in_range: 0
+--- !u!4 &346003271
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 346003269}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 14.88, y: 0.49, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 14
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &394693871
 GameObject:
   m_ObjectHideFlags: 0
@@ -139,29 +209,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dia_object: {fileID: 1392405587}
   lines:
-  - How very peculiar! Are you lost?
-  - well, i'm not from this... place?
-  - how astounding! you dont appear to be from this universe!
-  - could you help me get back by any chance
-  - No! SImply prepostorous!
-  - '...well, maybe. but first you''ll have to prove your worth to me!'
-  - awesome.
+  - Hey, whoever you are. i heard you could take me to this "s" planet.
+  - Aye, that be true. But pray tell, why should I?
+  - I'll smite you if you don't
+  - Thou darest challenge me?
+  - Nay! Not if I cleave thee asunder before thou layest a finger upon me!
   imgs:
   - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
   - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
   - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
   - {fileID: 21300000, guid: 4db80fefe7b020348bcbb894ba32f3e5, type: 3}
   - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
-  - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
-  - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
   imgs_r:
   - {fileID: 21300000, guid: 4482387f4cb3d534282586e8836f2072, type: 3}
   - {fileID: 21300000, guid: 4482387f4cb3d534282586e8836f2072, type: 3}
   - {fileID: 21300000, guid: 13a2b511f98d3634985b478e8fa8bc18, type: 3}
   - {fileID: 21300000, guid: 13a2b511f98d3634985b478e8fa8bc18, type: 3}
   - {fileID: 21300000, guid: f928f83584e7fa145aa9140f11c1135c, type: 3}
-  - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
-  - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
   player_in_range: 0
 --- !u!4 &394693873
 Transform:
@@ -336,7 +400,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 14
+  m_RootOrder: 15
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &574797768
 GameObject:
