@@ -8,7 +8,7 @@ public class ValgoBoss : BaseBoss
 
 	float walk_speed = 2.7f;
 	float jump_force = 12f;
-	float hp = 95;
+	float hp = 1;
 
 	int shots = 0;
 	float shotWait = 0.35f;
@@ -109,6 +109,19 @@ public class ValgoBoss : BaseBoss
 		audSource.GetComponent<AudioSource> ().Play ();
 
 		active = true;
+	}
+
+	IEnumerator IDefeatCutscene() {
+		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
+		SwitchState (BossState.Idle);
+
+		active = false;
+
+		yield return new WaitForSeconds (1f);
+
+		yield return StartCoroutine(TNPC.GetComponent<NPC> ().IAction());
+
+		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = true;
 	}
 
 	void Update()
@@ -288,7 +301,7 @@ public class ValgoBoss : BaseBoss
 		StartCoroutine(Flash());
 
 		if (hp <= 0) {
-			Destroy(gameObject);
+			StartCoroutine (IDefeatCutscene ());
 		}
 	}
 

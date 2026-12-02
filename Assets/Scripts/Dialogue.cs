@@ -27,7 +27,7 @@ public class Dialogue : MonoBehaviour {
 	
 	// Update is called once per frame
 	void Update () {
-		if (Input.GetButtonDown ("Confirm")) {
+		if (Input.GetButtonDown ("Confirm") || Input.GetButton ("SlowMvmt")) {
 			if (txt.text == lines [index]) {
 				NextLine ();
 			} else {

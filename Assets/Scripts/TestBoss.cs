@@ -8,7 +8,7 @@ public class TestBoss : BaseBoss
 
 	float walk_speed = 3f;
 	float jump_force = 14f;
-	float hp = 20;
+	float hp = 25;
 
 	BoxCollider2D boxcollider;
 	bool ground_touch = false;
@@ -110,8 +110,6 @@ public class TestBoss : BaseBoss
 		yield return StartCoroutine(TNPC2.GetComponent<NPC> ().IAction());
 
 		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = true;
-
-		active = true;
 	}
 
 	void Update()
