@@ -245,7 +245,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &540437697
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1447,6 +1447,7 @@ MonoBehaviour:
   - {fileID: 21300242, guid: 0ca8bd9aa1b2e5a42a40cdc4dce4f2fb, type: 3}
   bullet_prefab: {fileID: 1495272083022342, guid: 4d20c096b1de5fb4ba07250493eff587,
     type: 2}
+  doorico: {fileID: 540437696}
   myMusic: {fileID: 8300000, guid: c7085c240c833de4a82bd8b1ca7b5567, type: 3}
   audSource: {fileID: 695787064}
   current_state: 2

@@ -43,6 +43,9 @@ public class AntithisBoss : BaseBoss
 
 	bool[] dangerous_columns;
 
+	[SerializeField] AudioClip myMusic;
+	[SerializeField] GameObject audSource;
+
 
 	int curved_wave = 0;
 	int curved_phase = 0;
@@ -94,6 +97,8 @@ public class AntithisBoss : BaseBoss
 		anim = GetComponent<Animator> ();
 		Transform hitbox_transform = atk_hitbox.transform;
 		boxcollider = GetComponent<BoxCollider2D>();
+		audSource.GetComponent<AudioSource> ().clip = myMusic;
+		audSource.GetComponent<AudioSource> ().Play ();
 	}
 
 	void SwitchState(BossState state) {

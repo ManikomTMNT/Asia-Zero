@@ -8,7 +8,7 @@ public class ValgoBoss : BaseBoss
 
 	float walk_speed = 2.7f;
 	float jump_force = 12f;
-	float hp = 1;
+	float hp = 28;
 
 	int shots = 0;
 	float shotWait = 0.35f;
@@ -45,6 +45,7 @@ public class ValgoBoss : BaseBoss
 	float slash_move_speed = 5f;
 
 	[SerializeField] GameObject bullet_prefab;
+	[SerializeField] GameObject doorico;
 
 	[SerializeField] AudioClip myMusic;
 	[SerializeField] GameObject audSource;
@@ -120,6 +121,8 @@ public class ValgoBoss : BaseBoss
 		yield return new WaitForSeconds (1f);
 
 		yield return StartCoroutine(TNPC.GetComponent<NPC> ().IAction());
+
+		doorico.SetActive (true);
 
 		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = true;
 	}

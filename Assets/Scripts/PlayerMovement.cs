@@ -84,7 +84,7 @@ public class PlayerMovement : MonoBehaviour {
 	}
 
 	public void GetHit(int dmg) {
-		if (invulnera_time <= 0 && !is_bouncing) {
+		if (invulnera_time <= 0 && !is_bouncing && bounce_timer < -0.5f) {
 			invulnera_time = 4.0f;
 			hp -= dmg;
 		}
@@ -168,11 +168,9 @@ public class PlayerMovement : MonoBehaviour {
 	}
 
 	void FixedUpdate() {
-
+		bounce_timer -= Time.fixedDeltaTime;
 		if (is_bouncing) {
 			rb.velocity = bounce_direction * bounce_force;
-
-			bounce_timer -= Time.fixedDeltaTime;
 
 			if (bounce_timer <= 0f) {
 				is_bouncing = false;
@@ -181,7 +179,7 @@ public class PlayerMovement : MonoBehaviour {
 				return;
 			}
 		}
-
+		Debug.Log (bounce_timer);
 		dash_cooldown_timer -= Time.fixedDeltaTime;
 
 		if (is_dashing) {
