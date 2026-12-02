@@ -8,7 +8,7 @@ public class AntithisBoss : BaseBoss
 
 	float walk_speed = 5f;
 	float jump_force = 17f;
-	float hp = 30;
+	float hp = 20;
 
 	int shots = 0;
 	float shotWait = 0.35f;
