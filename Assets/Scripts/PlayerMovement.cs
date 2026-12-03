@@ -113,7 +113,7 @@ public class PlayerMovement : MonoBehaviour {
 			jump_buffer_timer -= Time.deltaTime;
 		}
 
-		if (Input.GetButtonDown("Attack") && !is_bouncing && slash_delay <= 0) {
+		if (Input.GetButtonDown("Attack") && !is_bouncing && slash_delay <= 0 && false) {
 			slash_delay = .4f;
 			atk_hitbox.Attack();
 			animator.SetTrigger("atk");
