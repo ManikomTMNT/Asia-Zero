@@ -29,11 +29,11 @@ public class PlayerMovement : MonoBehaviour {
 	bool is_charging_bounce = false;
 	Vector2 bounce_direction;
 
-	[SerializeField] float bounce_force = 15f;
+	float bounce_force = 11f;
 
 	PlayerBounceHitbox bounce_hitbox;
 
-	[SerializeField] float bounce_duration = 2f;
+	[SerializeField] float bounce_duration = 2.3f;
 	float bounce_timer = 0f;
 
 	[SerializeField] float coyote_time = 0.2f;
