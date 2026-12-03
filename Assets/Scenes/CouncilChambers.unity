@@ -230,13 +230,12 @@ GameObject:
   - component: {fileID: 270011666}
   - component: {fileID: 270011665}
   - component: {fileID: 270011664}
-  - component: {fileID: 270011663}
   - component: {fileID: 270011662}
   - component: {fileID: 270011661}
   - component: {fileID: 270011660}
   - component: {fileID: 270011659}
   m_Layer: 8
-  m_Name: hzhh
+  m_Name: sage
   m_TagString: NPC
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -316,18 +315,6 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
---- !u!114 &270011663
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 270011658}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 862064bd239261f47a7b219d6fe8c3ad, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  doorico: {fileID: 0}
 --- !u!114 &270011664
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -341,20 +328,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dia_object: {fileID: 147563973}
   lines:
-  - Hey there, people ive never seen before
-  - Who are you?
-  - Do you know of any "S planet?", and anyone who could take me there?
-  - Well, WE can't, but we know someone who can!
-  - who?
-  - Many people, in fact, but the closest one to here is Valgo.
-  - Issue is, its gonna be pretty hard to convince him probably
-  - Why? Does he not like people?
-  - no
-  - yes
-  - well, how unfortunate.
-  - Good luck, i guess.
-  imgs: []
-  imgs_r: []
+  - WHAT are you doing in council chambers?
+  - I know not. Thou shouldst ask him.
+  - I'm not from this place. I'm trying to get back.
+  - You expect me to believe some outsider simply appeared in our world?
+  - Yeah, basically
+  - '...Well, this is gonna be complex.'
+  - Regardless, I really couldnt care less right now. just, go meet Antithis in the
+    other room.
+  imgs:
+  - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
+  - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
+  - {fileID: 21300000, guid: 8120579406e8d584aaef305f0e71a91b, type: 3}
+  - {fileID: 21300000, guid: 8120579406e8d584aaef305f0e71a91b, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  imgs_r:
+  - {fileID: 21300000, guid: 9d80f08ef1d55b747889c53a02763e2d, type: 3}
+  - {fileID: 21300000, guid: 9d80f08ef1d55b747889c53a02763e2d, type: 3}
+  - {fileID: 21300000, guid: 9d80f08ef1d55b747889c53a02763e2d, type: 3}
+  - {fileID: 21300000, guid: 41ca4c6ec3319c5428cf5217646079bb, type: 3}
+  - {fileID: 21300000, guid: 41ca4c6ec3319c5428cf5217646079bb, type: 3}
+  - {fileID: 21300000, guid: 03295d2ee4b9a2545a74bb3c74890600, type: 3}
+  - {fileID: 21300000, guid: 9d80f08ef1d55b747889c53a02763e2d, type: 3}
+  leftRightActive: 00010100010000
   player_in_range: 0
 --- !u!212 &270011665
 SpriteRenderer:

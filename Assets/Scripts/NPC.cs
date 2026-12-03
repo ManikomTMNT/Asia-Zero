@@ -9,6 +9,7 @@ public class NPC : MonoBehaviour {
 	public Sprite[] imgs;
 	public Sprite[] imgs_r;
 	Dialogue dia;
+	public bool[] leftRightActive;
 
 	public bool player_in_range = false;
 
@@ -26,6 +27,8 @@ public class NPC : MonoBehaviour {
 		if (!dia_object.activeSelf) {
 			dia.lines = lines;
 			dia.imgs = imgs;
+			dia.imgs_r = imgs_r;
+			dia.lractive = leftRightActive;
 			dia.StartDialogue ();
 		}
 	}
@@ -35,6 +38,7 @@ public class NPC : MonoBehaviour {
 			dia.lines = lines;
 			dia.imgs = imgs;
 			dia.imgs_r = imgs_r;
+			dia.lractive = leftRightActive;
 			dia.StartDialogue ();
 			yield return new WaitUntil (() => !dia_object.activeSelf);
 		}

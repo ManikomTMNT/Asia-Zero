@@ -11,6 +11,7 @@ public class Dialogue : MonoBehaviour {
 	public UnityEngine.UI.Image imger;
 	public UnityEngine.UI.Image imger_r;
 	float text_speed = 0.04f;
+	public bool[] lractive;
 
 	GameObject player;
 
@@ -65,6 +66,14 @@ public class Dialogue : MonoBehaviour {
 			if (imgs_r [index] != imger_r.sprite) {
 				imger_r.sprite = imgs_r [index];
 				imger_r.GetComponent<Animator> ().Play ("DialogueSlideInR", -1, 0f);
+			}
+
+			if (lractive [index]) {
+				imger.color = new Color32(120, 120, 120, 255);
+				imger_r.color = Color.white;
+			} else {
+				imger_r.color = new Color32(120, 120, 120, 255);
+				imger.color = Color.white;
 			}
 
 			txt.text = "";

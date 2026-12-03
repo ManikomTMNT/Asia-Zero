@@ -89,6 +89,7 @@ public class PlayerMovement : MonoBehaviour {
 			invulnera_time = 4.0f;
 			hp -= dmg;
 			if (hp <= 0) {
+				Destroy(gameObject);
 				SceneManager.LoadScene ("GameOver");
 			}
 			SetHpBar ();
