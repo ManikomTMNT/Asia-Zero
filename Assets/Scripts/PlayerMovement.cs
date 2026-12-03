@@ -2,7 +2,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+using UnityEngine.SceneManagement;
 public class PlayerMovement : MonoBehaviour {
 
 	BoxCollider2D boxcollider;
@@ -88,6 +88,9 @@ public class PlayerMovement : MonoBehaviour {
 		if (invulnera_time <= 0 && !is_bouncing && bounce_timer < -0.5f) {
 			invulnera_time = 4.0f;
 			hp -= dmg;
+			if (hp <= 0) {
+				SceneManager.LoadScene ("GameOver");
+			}
 			SetHpBar ();
 		}
 
