@@ -40,4 +40,10 @@ public class PlayerBounceHitbox : MonoBehaviour {
 			
 		}
 	}
+
+	private void OnTriggerStay2D(Collider2D other) {
+		if (can_atk) {
+			OnTriggerEnter2D(other);
+		}
+	}
 }
