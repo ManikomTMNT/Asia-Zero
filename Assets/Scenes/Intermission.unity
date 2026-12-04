@@ -668,8 +668,6 @@ GameObject:
   - component: {fileID: 145085692}
   - component: {fileID: 145085696}
   - component: {fileID: 145085697}
-  - component: {fileID: 145085699}
-  - component: {fileID: 145085698}
   m_Layer: 8
   m_Name: hzhh
   m_TagString: NPC
@@ -710,12 +708,37 @@ MonoBehaviour:
   - Many people, in fact, but the closest one to here is Valgo.
   - Issue is, its gonna be pretty hard to convince him probably
   - Why? Does he not like people?
-  - no
-  - yes
+  - no.
+  - yes?
   - well, how unfortunate.
   - Good luck, i guess.
-  imgs: []
-  imgs_r: []
+  imgs:
+  - {fileID: 21300000, guid: c61e6e952a061d44f91bb3ebabed617f, type: 3}
+  - {fileID: 21300000, guid: c61e6e952a061d44f91bb3ebabed617f, type: 3}
+  - {fileID: 21300000, guid: 4db80fefe7b020348bcbb894ba32f3e5, type: 3}
+  - {fileID: 21300000, guid: 4db80fefe7b020348bcbb894ba32f3e5, type: 3}
+  - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
+  - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
+  - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: 8120579406e8d584aaef305f0e71a91b, type: 3}
+  - {fileID: 21300000, guid: 8120579406e8d584aaef305f0e71a91b, type: 3}
+  imgs_r:
+  - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
+  - {fileID: 21300000, guid: 1617220f7bec3cf48b85d2d9fe47e3d4, type: 3}
+  - {fileID: 21300000, guid: 1617220f7bec3cf48b85d2d9fe47e3d4, type: 3}
+  - {fileID: 21300000, guid: b29fd670b3e266a4c9846fb3a718825a, type: 3}
+  - {fileID: 21300000, guid: b29fd670b3e266a4c9846fb3a718825a, type: 3}
+  - {fileID: 21300000, guid: 8d2d776eb4d38d245b904aff4a5d8cc5, type: 3}
+  - {fileID: 21300000, guid: 8d2d776eb4d38d245b904aff4a5d8cc5, type: 3}
+  - {fileID: 21300000, guid: 8d2d776eb4d38d245b904aff4a5d8cc5, type: 3}
+  - {fileID: 21300000, guid: 8d2d776eb4d38d245b904aff4a5d8cc5, type: 3}
+  - {fileID: 21300000, guid: 9116906f275ded54488df8b44d686de5, type: 3}
+  - {fileID: 21300000, guid: 9116906f275ded54488df8b44d686de5, type: 3}
+  - {fileID: 21300000, guid: b29fd670b3e266a4c9846fb3a718825a, type: 3}
+  leftRightActive: 010001000100000100000100
   player_in_range: 0
 --- !u!212 &145085694
 SpriteRenderer:
@@ -765,7 +788,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 145085691}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -61.67, y: -13.25, z: 0}
+  m_LocalPosition: {x: -61.67, y: -13.52, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
@@ -800,51 +823,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   an: HzhhIdle
---- !u!61 &145085698
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 145085691}
-  m_Enabled: 1
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.56, y: 2.56}
-    newSize: {x: 2.56, y: 2.56}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  serializedVersion: 2
-  m_Size: {x: 0.43, y: 1.12}
-  m_EdgeRadius: 0
---- !u!50 &145085699
-Rigidbody2D:
-  serializedVersion: 4
-  m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 145085691}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDrag: 0
-  m_AngularDrag: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 1
-  m_Constraints: 4
 --- !u!1 &180108446
 GameObject:
   m_ObjectHideFlags: 0
@@ -1711,8 +1689,6 @@ GameObject:
   - component: {fileID: 389473823}
   - component: {fileID: 389473821}
   - component: {fileID: 389473820}
-  - component: {fileID: 389473819}
-  - component: {fileID: 389473818}
   m_Layer: 8
   m_Name: alice
   m_TagString: NPC
@@ -1720,51 +1696,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!61 &389473818
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 389473817}
-  m_Enabled: 1
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.56, y: 2.56}
-    newSize: {x: 2.56, y: 2.56}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  serializedVersion: 2
-  m_Size: {x: 0.43, y: 1.12}
-  m_EdgeRadius: 0
---- !u!50 &389473819
-Rigidbody2D:
-  serializedVersion: 4
-  m_ObjectHideFlags: 0
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 389473817}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDrag: 0
-  m_AngularDrag: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 1
-  m_Constraints: 4
 --- !u!114 &389473820
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1811,6 +1742,7 @@ MonoBehaviour:
   - ahahahahaha
   imgs: []
   imgs_r: []
+  leftRightActive: 
   player_in_range: 0
 --- !u!212 &389473824
 SpriteRenderer:
@@ -1860,7 +1792,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 389473817}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -63.15, y: -13.25, z: 0}
+  m_LocalPosition: {x: -63.15, y: -13.52, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}

@@ -349,6 +349,7 @@ MonoBehaviour:
   imgs_r: []
   imger: {fileID: 114697470738440202}
   imger_r: {fileID: 114528347788952624}
+  lractive: 
 --- !u!114 &114828678341458398
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -505,7 +506,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -303, y: 232.50003}
+  m_AnchoredPosition: {x: -303, y: 260.50006}
   m_SizeDelta: {x: 157, y: 53.741}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &224281164531061954
@@ -583,6 +584,6 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.3525, y: 0}
   m_AnchorMax: {x: 1, y: 0.76166815}
-  m_AnchoredPosition: {x: -444, y: 304}
+  m_AnchoredPosition: {x: -444, y: 332}
   m_SizeDelta: {x: -361, y: -402.99994}
   m_Pivot: {x: 0.5, y: 0.5}

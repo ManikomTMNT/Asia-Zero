@@ -34,7 +34,7 @@ public class PlayerMovement : MonoBehaviour {
 	PlayerBounceHitbox bounce_hitbox;
 
 	[SerializeField] float bounce_duration = 2.3f;
-	float bounce_timer = 0f;
+	float bounce_timer = -5f;
 
 	[SerializeField] float coyote_time = 0.2f;
 	[SerializeField] float jump_buffer_time = 0.15f;

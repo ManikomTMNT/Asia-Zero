@@ -166,6 +166,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
   - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
   - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
+  leftRightActive: 0100010001010001
   player_in_range: 0
 --- !u!4 &346003271
 Transform:
@@ -226,6 +227,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5440242023769d94a8572662465527b5, type: 3}
   - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
   - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
+  leftRightActive: 0100010000
   player_in_range: 0
 --- !u!4 &394693873
 Transform:
