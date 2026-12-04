@@ -8,7 +8,7 @@ public class AntithisBoss : BaseBoss
 
 	float walk_speed = 5f;
 	float jump_force = 17f;
-	float hp = 20;
+	float hp = 30;
 
 	int shots = 0;
 	float shotWait = 0.35f;
@@ -130,6 +130,7 @@ public class AntithisBoss : BaseBoss
 
 	IEnumerator IIntroCutscene() {
 		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
+		active = false;
 
 		yield return new WaitForSeconds (2f);
 
@@ -146,7 +147,7 @@ public class AntithisBoss : BaseBoss
 		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
 		SwitchState (BossState.Idle);
 
-		active = false;
+		active = false; 
 
 		yield return new WaitForSeconds (1f);
 
@@ -288,7 +289,7 @@ public class AntithisBoss : BaseBoss
 		StartCoroutine(Flash());
 
 		if (hp <= 0) {
-			Destroy(gameObject);
+			StartCoroutine (IDefeatCutscene ());
 		}
 	}
 

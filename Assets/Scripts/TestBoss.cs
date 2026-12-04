@@ -8,7 +8,7 @@ public class TestBoss : BaseBoss
 
 	float walk_speed = 3f;
 	float jump_force = 14f;
-	float hp = 25;
+	float hp = 45;
 
 	BoxCollider2D boxcollider;
 	bool ground_touch = false;

@@ -8,7 +8,7 @@ public class ValgoBoss : BaseBoss
 
 	float walk_speed = 2.7f;
 	float jump_force = 12f;
-	float hp = 28;
+	float hp = 50;
 
 	int shots = 0;
 	float shotWait = 0.35f;

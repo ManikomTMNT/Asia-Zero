@@ -1901,7 +1901,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Dashing (and bouncing) can also cancel bullets
+  m_Text: Bouncing can also cancel bullets
 --- !u!222 &833214013
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3080,11 +3080,12 @@ MonoBehaviour:
   - no
   - what the hell
   imgs:
-  - {fileID: 21300000, guid: e39883e46387e564b836725817ffc7f4, type: 3}
-  - {fileID: 21300000, guid: 06ade0ef75d0c9b40b9a50c1795211e7, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
   - {fileID: 21300000, guid: d16f455eebb6af74593c37a1db88b847, type: 3}
-  - {fileID: 21300000, guid: 30ace0d157a08634eb54eb7764935676, type: 3}
+  - {fileID: 0}
   imgs_r: []
+  leftRightActive: 
   player_in_range: 0
 --- !u!61 &1382431486
 BoxCollider2D:
@@ -3325,7 +3326,7 @@ Prefab:
     - target: {fileID: 114968227356422866, guid: 5295bf9f075935f429e410301f1bdc24,
         type: 2}
       propertyPath: maxX
-      value: 130
+      value: 88
       objectReference: {fileID: 0}
     - target: {fileID: 20240804079511274, guid: 5295bf9f075935f429e410301f1bdc24,
         type: 2}

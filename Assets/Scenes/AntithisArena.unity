@@ -516,6 +516,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5440242023769d94a8572662465527b5, type: 3}
   - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
   - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
+  leftRightActive: 0001000100
   player_in_range: 0
 --- !u!4 &607433318
 Transform:
@@ -610,6 +611,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 73628c9c7dcd0b34d881e0c5eb2f9f54, type: 3}
   - {fileID: 21300000, guid: 73628c9c7dcd0b34d881e0c5eb2f9f54, type: 3}
   - {fileID: 21300000, guid: 4ec03a23649968e4481df7c5e8ec6b07, type: 3}
+  leftRightActive: 00010001000100
   player_in_range: 0
 --- !u!4 &712589651
 Transform:
@@ -1705,4 +1707,4 @@ MonoBehaviour:
     type: 2}
   current_state: 0
   TNPC: {fileID: 712589649}
-  TNPC2: {fileID: 712589649}
+  TNPC2: {fileID: 607433316}

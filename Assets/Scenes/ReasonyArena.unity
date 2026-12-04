@@ -1337,7 +1337,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1455184503}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.06746, y: -0.92661196, z: 0}
+  m_LocalPosition: {x: 37.7, y: -8.9, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
@@ -4887,13 +4887,13 @@ MonoBehaviour:
   - S planet huh? what else is new?
   - Anyway i could help you get there. but i dont want to. so, uh, bye.
   imgs:
-  - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
+  - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
   - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
   - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
   - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
   - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
   imgs_r:
-  - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
+  - {fileID: 21300000, guid: a8020ac0fd000804d9ba750395fb2539, type: 3}
   - {fileID: 21300000, guid: a8020ac0fd000804d9ba750395fb2539, type: 3}
   - {fileID: 21300000, guid: b53a18969f00e164ea9b1714f00f2366, type: 3}
   - {fileID: 21300000, guid: b53a18969f00e164ea9b1714f00f2366, type: 3}
@@ -4907,7 +4907,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 2032956318}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.06746, y: -0.92661196, z: 0}
+  m_LocalPosition: {x: 36.2, y: -7.1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}

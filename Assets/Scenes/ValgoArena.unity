@@ -1513,7 +1513,7 @@ MonoBehaviour:
   audSource: {fileID: 695787064}
   current_state: 2
   TNPC: {fileID: 394693871}
-  TNPC2: {fileID: 0}
+  TNPC2: {fileID: 346003269}
 --- !u!61 &2113656862
 BoxCollider2D:
   m_ObjectHideFlags: 0
