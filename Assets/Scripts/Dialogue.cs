@@ -69,11 +69,11 @@ public class Dialogue : MonoBehaviour {
 			}
 
 			if (lractive [index]) {
-				imger.color = new Color32(120, 120, 120, 255);
-				imger_r.color = Color.white;
-			} else {
-				imger_r.color = new Color32(120, 120, 120, 255);
+				imger_r.color = new Color32(160, 160, 160, 255);
 				imger.color = Color.white;
+			} else {
+				imger.color = new Color32(160, 160, 160, 255);
+				imger_r.color = Color.white;
 			}
 
 			txt.text = "";

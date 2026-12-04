@@ -131,7 +131,7 @@ public class PlayerMovement : MonoBehaviour {
 		}
 
 		// BOUNCE CRAP
-		if (Input.GetButtonDown("Bounce") && !is_bouncing) {
+		if (Input.GetButtonDown("Bounce") && !is_bouncing && bounce_timer < -0.75f) {
 			is_charging_bounce = true;
 		}
 

@@ -162,7 +162,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1992964602280706}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.02414835, y: 2.0767307, z: 0}
+  m_LocalPosition: {x: -6.02, y: -0.65, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 4694345115727188}
@@ -363,7 +363,6 @@ MonoBehaviour:
   can_move: 1
   movement_spd: 6
   jump_force: 14
-  bounce_force: 15
   bounce_duration: 2
   coyote_time: 0.2
   jump_buffer_time: 0.15
