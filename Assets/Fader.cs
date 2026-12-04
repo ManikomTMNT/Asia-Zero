@@ -6,7 +6,6 @@ using UnityEngine.SceneManagement;
 public class Fader : MonoBehaviour {
 
 	Animator anim;
-	bool willRoom = false;
 	string rm;
 
 	void Awake() {
@@ -15,7 +14,6 @@ public class Fader : MonoBehaviour {
 	}
 
 	public void FadeToRoom(string rom) {
-		willRoom = true;
 		rm = rom;
 		GetComponent<UnityEngine.UI.Image> ().enabled = true;
 		StartCoroutine(IRoomFade());
