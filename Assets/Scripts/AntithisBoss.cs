@@ -8,7 +8,7 @@ public class AntithisBoss : BaseBoss
 
 	float walk_speed = 5f;
 	float jump_force = 17f;
-	float hp = 30;
+	float hp = 35;
 
 	int shots = 0;
 	float shotWait = 0.35f;
@@ -144,16 +144,28 @@ public class AntithisBoss : BaseBoss
 	}
 
 	IEnumerator IDefeatCutscene() {
+		ResetX ();
 		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
 		SwitchState (BossState.Idle);
 
 		active = false; 
 
+		anim.SetBool("walk", false);
+		anim.SetBool("jump", false);
+		anim.SetBool("fall", false);
+		anim.SetBool("magic", false);
+		anim.SetBool("magicw", false);
+		anim.SetBool("dash", false);
+		anim.SetBool("dashwindup", false);
+		anim.SetBool("jump", false);
+
 		yield return new WaitForSeconds (1f);
 
 		yield return StartCoroutine(TNPC2.GetComponent<NPC> ().IAction());
 
-		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = true;
+		GameObject.FindGameObjectWithTag("Canv").transform.Find("Fader").GetComponent<Fader>().FadeToRoom("Ending");
+
+		Destroy (GameObject.FindGameObjectWithTag ("Player"));
 	}
 
 	void Update()

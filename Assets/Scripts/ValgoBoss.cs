@@ -114,10 +114,24 @@ public class ValgoBoss : BaseBoss
 	}
 
 	IEnumerator IDefeatCutscene() {
+		ResetX ();
 		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
 		SwitchState (BossState.Idle);
 
 		active = false;
+
+		anim.Play("Idle");
+		anim.SetBool("walk", false);
+		anim.SetBool("jump", false);
+		anim.SetBool("fall", false);
+		anim.SetBool("dash", false);
+		anim.SetBool("dashwindup", false);
+		anim.SetBool("airdash", false);
+		anim.SetBool("bullet", false);
+		anim.SetBool("bulletwindup", false);
+		anim.SetBool("slash1", false);
+		anim.SetBool("slash2", false);
+		anim.SetBool("slashwindup", false);
 
 		yield return new WaitForSeconds (1f);
 

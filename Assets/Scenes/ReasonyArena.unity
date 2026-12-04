@@ -909,7 +909,7 @@ GameObject:
   - component: {fileID: 1054887490}
   - component: {fileID: 1054887489}
   m_Layer: 0
-  m_Name: placeholder (5)
+  m_Name: Border1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -926,7 +926,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 749c927020c995248b7c76a5530fa73c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  debuggo: 0
+  debuggo: 1
 --- !u!212 &1054887490
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -959,12 +959,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 6d16abfde022e4140bf26d2fed8eb631, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.184}
   m_FlipX: 0
   m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 1.25, y: 1.18}
+  m_DrawMode: 1
+  m_Size: {x: 0.7423496, y: 10.100146}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -982,16 +982,16 @@ BoxCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
+    border: {x: 0.049999997, y: 0.049999997, z: 0.049999997, w: 0.049999997}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.25, y: 1.18}
-    newSize: {x: 1.25, y: 1.18}
+    oldSize: {x: 0.16, y: 0.16}
+    newSize: {x: 0.7423496, y: 10.100146}
     adaptiveTilingThreshold: 0.5
-    drawMode: 0
+    drawMode: 1
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.25, y: 1.18}
+  m_Size: {x: 0.59, y: 10.17}
   m_EdgeRadius: 0
 --- !u!4 &1054887492
 Transform:
@@ -1000,8 +1000,8 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 1054887488}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.06, y: 1.14, z: 0}
-  m_LocalScale: {x: 0.7900459, y: 13.07212, z: 1}
+  m_LocalPosition: {x: -8.11, y: 3.1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 13
@@ -1115,42 +1115,42 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   debuggo: 0
---- !u!1 &1129961445
+--- !u!1 &1180345155
 GameObject:
   m_ObjectHideFlags: 0
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
   serializedVersion: 5
   m_Component:
-  - component: {fileID: 1129961449}
-  - component: {fileID: 1129961448}
-  - component: {fileID: 1129961447}
-  - component: {fileID: 1129961446}
+  - component: {fileID: 1180345159}
+  - component: {fileID: 1180345158}
+  - component: {fileID: 1180345157}
+  - component: {fileID: 1180345156}
   m_Layer: 0
-  m_Name: placeholder (6)
+  m_Name: Border2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 0
---- !u!114 &1129961446
+--- !u!114 &1180345156
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 1129961445}
+  m_GameObject: {fileID: 1180345155}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 749c927020c995248b7c76a5530fa73c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  debuggo: 0
---- !u!212 &1129961447
+  debuggo: 1
+--- !u!212 &1180345157
 SpriteRenderer:
   m_ObjectHideFlags: 0
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 1129961445}
+  m_GameObject: {fileID: 1180345155}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -1177,21 +1177,21 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 6d16abfde022e4140bf26d2fed8eb631, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.184}
   m_FlipX: 0
   m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 1.25, y: 1.18}
+  m_DrawMode: 1
+  m_Size: {x: 0.7423496, y: 10.100146}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
---- !u!61 &1129961448
+--- !u!61 &1180345158
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 1129961445}
+  m_GameObject: {fileID: 1180345155}
   m_Enabled: 1
   m_Density: 1
   m_Material: {fileID: 0}
@@ -1200,26 +1200,26 @@ BoxCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
+    border: {x: 0.049999997, y: 0.049999997, z: 0.049999997, w: 0.049999997}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.25, y: 1.18}
-    newSize: {x: 1.25, y: 1.18}
+    oldSize: {x: 0.16, y: 0.16}
+    newSize: {x: 0.7423496, y: 10.100146}
     adaptiveTilingThreshold: 0.5
-    drawMode: 0
+    drawMode: 1
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.25, y: 1.18}
+  m_Size: {x: 0.66, y: 9.99}
   m_EdgeRadius: 0
---- !u!4 &1129961449
+--- !u!4 &1180345159
 Transform:
   m_ObjectHideFlags: 0
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
-  m_GameObject: {fileID: 1129961445}
+  m_GameObject: {fileID: 1180345155}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.53, y: 1.19, z: 0}
-  m_LocalScale: {x: 0.7900459, y: 13.07212, z: 1}
+  m_LocalPosition: {x: 8.06, y: 3.03, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 14
@@ -4927,7 +4927,7 @@ GameObject:
   - component: {fileID: 2113656861}
   - component: {fileID: 2113656866}
   m_Layer: 8
-  m_Name: TestBoss
+  m_Name: Reasony
   m_TagString: Boss
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4949,7 +4949,7 @@ MonoBehaviour:
   shockwave_prefab: {fileID: 1986985994697496, guid: 1a81b620d251e9b48ae0ce572823ad86,
     type: 2}
   wall1: {fileID: 1054887488}
-  wall2: {fileID: 1129961445}
+  wall2: {fileID: 1180345155}
   TNPC: {fileID: 1455184503}
   TNPC2: {fileID: 2032956318}
   myMusic: {fileID: 8300000, guid: 728c8cd25cea13944b2a3fc7499da147, type: 3}

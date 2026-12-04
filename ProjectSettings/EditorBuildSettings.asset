@@ -29,3 +29,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/GameOver.unity
     guid: c16a7c56affaed048a7f8065ce1104a3
+  - enabled: 1
+    path: Assets/Scenes/Ending.unity
+    guid: 00000000000000000000000000000000

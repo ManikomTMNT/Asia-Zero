@@ -98,10 +98,15 @@ public class TestBoss : BaseBoss
 	}
 
 	IEnumerator IDefeatCutscene() {
+		rb.velocity = new Vector2 (0, rb.velocity.y);
 		GameObject.FindGameObjectWithTag ("Player").GetComponent<PlayerMovement> ().can_move = false;
 		SwitchState (BossState.Idle);
 
 		active = false;
+		anim.SetBool("walking", false);
+		anim.SetBool("in_air", false);
+		anim.SetBool("slashing", false);
+		anim.SetBool("bull", false);
 		wall1.SetActive(false);
 		wall2.SetActive(false);
 
