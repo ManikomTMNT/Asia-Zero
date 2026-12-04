@@ -21,7 +21,8 @@ public class SceneDoor : MonoBehaviour {
 	void OnTriggerEnter2D(Collider2D collision) {
 		if (collision.CompareTag("Player")) {
 			SceneManager.sceneLoaded += OnSceneLoaded;
-			SceneManager.LoadScene(sceneo);
+			//SceneManager.LoadScene(sceneo);
+			GameObject.FindGameObjectWithTag("Canv").transform.Find("Fader").GetComponent<Fader>().FadeToRoom(sceneo);
 		}
 	}
 
