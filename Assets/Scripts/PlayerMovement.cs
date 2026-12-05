@@ -39,6 +39,9 @@ public class PlayerMovement : MonoBehaviour {
 	[SerializeField] float coyote_time = 0.2f;
 	[SerializeField] float jump_buffer_time = 0.15f;
 
+	int bounce_hits = 0;
+	const int max_bounce_hits = 5;
+
 	float coyote_timer;
 	float jump_buffer_timer;
 
@@ -131,12 +134,13 @@ public class PlayerMovement : MonoBehaviour {
 		}
 
 		// BOUNCE CRAP
-		if (Input.GetButtonDown("Bounce") && !is_bouncing && bounce_timer < -0.75f) {
+		if (Input.GetButtonDown("Bounce") && !is_bouncing && bounce_timer < -1.5f) {
 			is_charging_bounce = true;
 			animator.SetBool ("baller", true);
 		}
 
 		if (Input.GetButton("Bounce") && is_charging_bounce) {
+			bounce_hits = 0;
 			rb.velocity = new Vector2(rb.velocity.x, rb.velocity.y * 0.065f);
 
 			bouncernouncer.SetActive(true);
@@ -175,6 +179,19 @@ public class PlayerMovement : MonoBehaviour {
 			bounce_hitbox.can_atk = false;
 			is_bouncing = false;
 			bounce_timer = 0f;
+		}
+	}
+
+	public void CountBounceHit() {
+		if (!is_bouncing) return;
+
+		bounce_hits++;
+
+		if (bounce_hits >= max_bounce_hits) {
+			is_bouncing = false;
+			bounce_timer = 0f;
+			bounce_hitbox.can_atk = false;
+			animator.SetBool("baller", false);
 		}
 	}
 
@@ -311,14 +328,18 @@ public class PlayerMovement : MonoBehaviour {
 	void OnCollisionEnter2D(Collision2D collision) {
 
 		if (is_bouncing) {
-			ContactPoint2D contact = collision.contacts[0];
+			CountBounceHit();
 
-			bounce_direction = Vector2.Reflect(
-				bounce_direction,
-				contact.normal
-			).normalized;
+			if (is_bouncing) {
+				ContactPoint2D contact = collision.contacts[0];
 
-			rb.velocity = bounce_direction * bounce_force;
+				bounce_direction = Vector2.Reflect(
+					bounce_direction,
+					contact.normal
+				).normalized;
+
+				rb.velocity = bounce_direction * bounce_force;
+			}
 		}
 
 		if (collision.gameObject.CompareTag("Enemy") ||
@@ -328,6 +349,12 @@ public class PlayerMovement : MonoBehaviour {
 	}
 
 	public void EnemRebound(Vector2 contact) {
+		if (!is_bouncing) return;
+
+		CountBounceHit();
+
+		if (!is_bouncing) return;
+
 		Vector2 normal = (contact - (Vector2)transform.position).normalized;
 
 		bounce_direction = Vector2.Reflect(

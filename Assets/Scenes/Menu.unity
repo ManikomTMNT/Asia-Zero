@@ -722,7 +722,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: v0.99a
+  m_Text: v0.99b
 --- !u!222 &1791571650
 CanvasRenderer:
   m_ObjectHideFlags: 0
