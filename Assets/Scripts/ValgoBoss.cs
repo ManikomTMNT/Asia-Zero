@@ -119,8 +119,6 @@ public class ValgoBoss : BaseBoss
 		SwitchState (BossState.Idle);
 
 		active = false;
-
-		anim.Play("Idle");
 		anim.SetBool("walk", false);
 		anim.SetBool("jump", false);
 		anim.SetBool("fall", false);

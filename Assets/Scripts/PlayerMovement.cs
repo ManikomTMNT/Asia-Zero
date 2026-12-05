@@ -133,6 +133,7 @@ public class PlayerMovement : MonoBehaviour {
 		// BOUNCE CRAP
 		if (Input.GetButtonDown("Bounce") && !is_bouncing && bounce_timer < -0.75f) {
 			is_charging_bounce = true;
+			animator.SetBool ("baller", true);
 		}
 
 		if (Input.GetButton("Bounce") && is_charging_bounce) {
@@ -170,6 +171,7 @@ public class PlayerMovement : MonoBehaviour {
 		}
 
 		if ((Input.GetButtonDown("Bounce") && is_bouncing) || !can_move) {
+			animator.SetBool ("baller", false);
 			bounce_hitbox.can_atk = false;
 			is_bouncing = false;
 			bounce_timer = 0f;
@@ -183,6 +185,7 @@ public class PlayerMovement : MonoBehaviour {
 
 			if (bounce_timer <= 0f) {
 				is_bouncing = false;
+				animator.SetBool ("baller", false);
 				bounce_hitbox.can_atk = false;
 			} else {
 				return;

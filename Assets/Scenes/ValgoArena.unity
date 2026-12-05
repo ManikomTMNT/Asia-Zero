@@ -149,23 +149,23 @@ MonoBehaviour:
   - Trying to get home.
   - '...Ah. A noble pursuit, indeed.'
   imgs:
-  - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
   - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
   - {fileID: 21300000, guid: a444c65ab5cd3eb4a820c731d419a75d, type: 3}
-  - {fileID: 21300000, guid: 4db80fefe7b020348bcbb894ba32f3e5, type: 3}
-  - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
-  - {fileID: 21300000, guid: fa7505ca0a01d6f45a7f5d85e2f24fd4, type: 3}
-  - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
-  - {fileID: 21300000, guid: 6c3692d12cc5c96418ecd8f9c4058a2d, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: fec8b335b506dd443bfbd0047df04801, type: 3}
+  - {fileID: 21300000, guid: 8120579406e8d584aaef305f0e71a91b, type: 3}
+  - {fileID: 21300000, guid: 8120579406e8d584aaef305f0e71a91b, type: 3}
   imgs_r:
   - {fileID: 21300000, guid: dff31b8f1e3d1c64fb0a24cc9f6bf392, type: 3}
-  - {fileID: 21300000, guid: 4482387f4cb3d534282586e8836f2072, type: 3}
-  - {fileID: 21300000, guid: 13a2b511f98d3634985b478e8fa8bc18, type: 3}
-  - {fileID: 21300000, guid: 13a2b511f98d3634985b478e8fa8bc18, type: 3}
-  - {fileID: 21300000, guid: f928f83584e7fa145aa9140f11c1135c, type: 3}
-  - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
-  - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
-  - {fileID: 21300000, guid: 48feac5c75625a04a8539e0b781c892b, type: 3}
+  - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
+  - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
+  - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
+  - {fileID: 21300000, guid: e83f9e9c32b413347b5db8f5988e6bcb, type: 3}
+  - {fileID: 21300000, guid: 4746cc4fadf722a40a26cfe3ec8451fc, type: 3}
+  - {fileID: 21300000, guid: 4746cc4fadf722a40a26cfe3ec8451fc, type: 3}
+  - {fileID: 21300000, guid: 4746cc4fadf722a40a26cfe3ec8451fc, type: 3}
   leftRightActive: 0100010001010001
   player_in_range: 0
 --- !u!4 &346003271
